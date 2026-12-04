@@ -1,10 +1,10 @@
 {
  "asset": "xrp",
- "generated_at": "2026-12-02T22:43:50Z",
- "run_date": "2026-12-02",
+ "generated_at": "2026-12-04T01:59:21Z",
+ "run_date": "2026-12-04",
  "last_close": {
-  "date": "2026-12-01",
-  "price": 0.9474
+  "date": "2026-12-03",
+  "price": 0.8506
  },
  "methods": {
   "arima": {
@@ -25,23 +25,23 @@
    "status": "ok",
    "error": null,
    "params": {
-    "trend_annual_pct": 24.44,
-    "trend_annual_pct_raw": 24.44,
+    "trend_annual_pct": 24.41,
+    "trend_annual_pct_raw": 24.41,
     "trend_capped": false,
-    "deviation_from_trend_pct": -40.29,
-    "phi": 0.99458,
-    "half_life_bars": 127.5,
-    "window_bars": 3131
+    "deviation_from_trend_pct": -46.38,
+    "phi": 0.99465,
+    "half_life_bars": 129.2,
+    "window_bars": 3133
    }
   },
   "montecarlo": {
    "status": "ok",
    "error": null,
    "params": {
-    "mu_daily": 0.000044,
-    "mu_daily_raw": 0.000044,
+    "mu_daily": 9e-6,
+    "mu_daily_raw": 9e-6,
     "drift_capped": false,
-    "sigma_daily": 0.039767,
+    "sigma_daily": 0.039858,
     "paths": 10000,
     "drift_bars": 3650,
     "vol_bars": 1095
@@ -50,1482 +50,1482 @@
  },
  "daily": [
   {
-   "date": "2026-12-02",
-   "arima": 0.9472,
-   "reversion": 0.9506,
-   "montecarlo": 0.9464,
-   "consensus": 0.9481,
-   "low": 0.8909,
-   "high": 1.0144
-  },
-  {
-   "date": "2026-12-03",
-   "arima": 0.9472,
-   "reversion": 0.9538,
-   "montecarlo": 0.9475,
-   "consensus": 0.9495,
-   "low": 0.8704,
-   "high": 1.0453
-  },
-  {
    "date": "2026-12-04",
-   "arima": 0.9472,
-   "reversion": 0.9571,
-   "montecarlo": 0.9471,
-   "consensus": 0.9504,
-   "low": 0.8558,
-   "high": 1.0703
+   "arima": 0.8544,
+   "reversion": 0.854,
+   "montecarlo": 0.8516,
+   "consensus": 0.8533,
+   "low": 0.8003,
+   "high": 0.9112
   },
   {
    "date": "2026-12-05",
-   "arima": 0.9472,
-   "reversion": 0.9603,
-   "montecarlo": 0.9482,
-   "consensus": 0.9519,
-   "low": 0.8442,
-   "high": 1.0922
+   "arima": 0.8542,
+   "reversion": 0.8573,
+   "montecarlo": 0.8514,
+   "consensus": 0.8543,
+   "low": 0.7823,
+   "high": 0.9395
   },
   {
    "date": "2026-12-06",
-   "arima": 0.9472,
-   "reversion": 0.9635,
-   "montecarlo": 0.9481,
-   "consensus": 0.9529,
-   "low": 0.8346,
-   "high": 1.1122
+   "arima": 0.8542,
+   "reversion": 0.8607,
+   "montecarlo": 0.8521,
+   "consensus": 0.8556,
+   "low": 0.7696,
+   "high": 0.9625
   },
   {
    "date": "2026-12-07",
-   "arima": 0.9472,
-   "reversion": 0.9667,
-   "montecarlo": 0.9469,
-   "consensus": 0.9536,
-   "low": 0.8263,
-   "high": 1.1309
+   "arima": 0.8542,
+   "reversion": 0.864,
+   "montecarlo": 0.8514,
+   "consensus": 0.8565,
+   "low": 0.7596,
+   "high": 0.9828
   },
   {
    "date": "2026-12-08",
-   "arima": 0.9472,
-   "reversion": 0.9699,
-   "montecarlo": 0.9495,
-   "consensus": 0.9555,
-   "low": 0.8191,
-   "high": 1.1484
+   "arima": 0.8542,
+   "reversion": 0.8673,
+   "montecarlo": 0.8509,
+   "consensus": 0.8575,
+   "low": 0.7513,
+   "high": 1.0013
   },
   {
    "date": "2026-12-09",
-   "arima": 0.9472,
-   "reversion": 0.9731,
-   "montecarlo": 0.9478,
-   "consensus": 0.956,
-   "low": 0.8127,
-   "high": 1.1652
+   "arima": 0.8542,
+   "reversion": 0.8707,
+   "montecarlo": 0.8517,
+   "consensus": 0.8589,
+   "low": 0.7442,
+   "high": 1.0186
   },
   {
    "date": "2026-12-10",
-   "arima": 0.9472,
-   "reversion": 0.9763,
-   "montecarlo": 0.9471,
-   "consensus": 0.9569,
-   "low": 0.8069,
-   "high": 1.1812
+   "arima": 0.8542,
+   "reversion": 0.874,
+   "montecarlo": 0.851,
+   "consensus": 0.8597,
+   "low": 0.7381,
+   "high": 1.035
   },
   {
    "date": "2026-12-11",
-   "arima": 0.9472,
-   "reversion": 0.9795,
-   "montecarlo": 0.9473,
-   "consensus": 0.958,
-   "low": 0.8016,
-   "high": 1.1967
+   "arima": 0.8542,
+   "reversion": 0.8774,
+   "montecarlo": 0.851,
+   "consensus": 0.8608,
+   "low": 0.7327,
+   "high": 1.0506
   },
   {
    "date": "2026-12-12",
-   "arima": 0.9472,
-   "reversion": 0.9826,
-   "montecarlo": 0.948,
-   "consensus": 0.9593,
-   "low": 0.7969,
-   "high": 1.2117
+   "arima": 0.8542,
+   "reversion": 0.8807,
+   "montecarlo": 0.851,
+   "consensus": 0.862,
+   "low": 0.7278,
+   "high": 1.0657
   },
   {
    "date": "2026-12-13",
-   "arima": 0.9472,
-   "reversion": 0.9858,
-   "montecarlo": 0.9486,
-   "consensus": 0.9605,
-   "low": 0.7925,
-   "high": 1.2263
+   "arima": 0.8542,
+   "reversion": 0.884,
+   "montecarlo": 0.8504,
+   "consensus": 0.8629,
+   "low": 0.7229,
+   "high": 1.0802
   },
   {
    "date": "2026-12-14",
-   "arima": 0.9472,
-   "reversion": 0.989,
-   "montecarlo": 0.9491,
-   "consensus": 0.9618,
-   "low": 0.7885,
-   "high": 1.2406
+   "arima": 0.8542,
+   "reversion": 0.8874,
+   "montecarlo": 0.8507,
+   "consensus": 0.8641,
+   "low": 0.7137,
+   "high": 1.0944
   },
   {
    "date": "2026-12-15",
-   "arima": 0.9472,
-   "reversion": 0.9922,
-   "montecarlo": 0.9489,
-   "consensus": 0.9627,
-   "low": 0.7833,
-   "high": 1.2545
+   "arima": 0.8542,
+   "reversion": 0.8907,
+   "montecarlo": 0.851,
+   "consensus": 0.8653,
+   "low": 0.7108,
+   "high": 1.1081
   },
   {
    "date": "2026-12-16",
-   "arima": 0.9472,
-   "reversion": 0.9954,
-   "montecarlo": 0.948,
-   "consensus": 0.9635,
-   "low": 0.7782,
-   "high": 1.2681
+   "arima": 0.8542,
+   "reversion": 0.894,
+   "montecarlo": 0.8511,
+   "consensus": 0.8664,
+   "low": 0.7048,
+   "high": 1.1216
   },
   {
    "date": "2026-12-17",
-   "arima": 0.9472,
-   "reversion": 0.9985,
-   "montecarlo": 0.949,
-   "consensus": 0.9649,
-   "low": 0.7732,
-   "high": 1.2814
+   "arima": 0.8542,
+   "reversion": 0.8973,
+   "montecarlo": 0.8517,
+   "consensus": 0.8677,
+   "low": 0.6995,
+   "high": 1.1347
   },
   {
    "date": "2026-12-18",
-   "arima": 0.9472,
-   "reversion": 1.0017,
-   "montecarlo": 0.9499,
-   "consensus": 0.9663,
-   "low": 0.7684,
-   "high": 1.2945
+   "arima": 0.8542,
+   "reversion": 0.9006,
+   "montecarlo": 0.8521,
+   "consensus": 0.869,
+   "low": 0.6963,
+   "high": 1.1476
   },
   {
    "date": "2026-12-19",
-   "arima": 0.9472,
-   "reversion": 1.0048,
-   "montecarlo": 0.9488,
-   "consensus": 0.9669,
-   "low": 0.7638,
-   "high": 1.3073
+   "arima": 0.8542,
+   "reversion": 0.904,
+   "montecarlo": 0.8506,
+   "consensus": 0.8696,
+   "low": 0.6916,
+   "high": 1.1602
   },
   {
    "date": "2026-12-20",
-   "arima": 0.9472,
-   "reversion": 1.008,
-   "montecarlo": 0.95,
-   "consensus": 0.9684,
-   "low": 0.7593,
-   "high": 1.32
+   "arima": 0.8542,
+   "reversion": 0.9073,
+   "montecarlo": 0.8519,
+   "consensus": 0.8711,
+   "low": 0.6871,
+   "high": 1.1727
   },
   {
    "date": "2026-12-21",
-   "arima": 0.9472,
-   "reversion": 1.0111,
-   "montecarlo": 0.95,
-   "consensus": 0.9694,
-   "low": 0.755,
-   "high": 1.3325
+   "arima": 0.8542,
+   "reversion": 0.9106,
+   "montecarlo": 0.8509,
+   "consensus": 0.8719,
+   "low": 0.6817,
+   "high": 1.185
   },
   {
    "date": "2026-12-22",
-   "arima": 0.9472,
-   "reversion": 1.0143,
-   "montecarlo": 0.9506,
-   "consensus": 0.9707,
-   "low": 0.7508,
-   "high": 1.3448
+   "arima": 0.8542,
+   "reversion": 0.9139,
+   "montecarlo": 0.8525,
+   "consensus": 0.8735,
+   "low": 0.6798,
+   "high": 1.197
   },
   {
    "date": "2026-12-23",
-   "arima": 0.9472,
-   "reversion": 1.0174,
-   "montecarlo": 0.9506,
-   "consensus": 0.9717,
-   "low": 0.7467,
-   "high": 1.3569
+   "arima": 0.8542,
+   "reversion": 0.9172,
+   "montecarlo": 0.8513,
+   "consensus": 0.8742,
+   "low": 0.6743,
+   "high": 1.2089
   },
   {
    "date": "2026-12-24",
-   "arima": 0.9472,
-   "reversion": 1.0206,
-   "montecarlo": 0.9491,
-   "consensus": 0.9723,
-   "low": 0.7428,
-   "high": 1.3688
+   "arima": 0.8542,
+   "reversion": 0.9205,
+   "montecarlo": 0.8517,
+   "consensus": 0.8755,
+   "low": 0.6703,
+   "high": 1.2207
   },
   {
    "date": "2026-12-25",
-   "arima": 0.9472,
-   "reversion": 1.0237,
-   "montecarlo": 0.9499,
-   "consensus": 0.9736,
-   "low": 0.7389,
-   "high": 1.3807
+   "arima": 0.8542,
+   "reversion": 0.9238,
+   "montecarlo": 0.8523,
+   "consensus": 0.8767,
+   "low": 0.6668,
+   "high": 1.2323
   },
   {
    "date": "2026-12-26",
-   "arima": 0.9472,
-   "reversion": 1.0268,
-   "montecarlo": 0.9512,
-   "consensus": 0.9751,
-   "low": 0.7351,
-   "high": 1.3924
+   "arima": 0.8542,
+   "reversion": 0.9271,
+   "montecarlo": 0.8538,
+   "consensus": 0.8784,
+   "low": 0.6648,
+   "high": 1.2438
   },
   {
    "date": "2026-12-27",
-   "arima": 0.9472,
-   "reversion": 1.03,
-   "montecarlo": 0.9493,
-   "consensus": 0.9755,
-   "low": 0.7315,
-   "high": 1.4039
+   "arima": 0.8542,
+   "reversion": 0.9304,
+   "montecarlo": 0.8524,
+   "consensus": 0.879,
+   "low": 0.6598,
+   "high": 1.2552
   },
   {
    "date": "2026-12-28",
-   "arima": 0.9472,
-   "reversion": 1.0331,
-   "montecarlo": 0.9494,
-   "consensus": 0.9766,
-   "low": 0.7279,
-   "high": 1.4154
+   "arima": 0.8542,
+   "reversion": 0.9337,
+   "montecarlo": 0.852,
+   "consensus": 0.88,
+   "low": 0.6561,
+   "high": 1.2664
   },
   {
    "date": "2026-12-29",
-   "arima": 0.9472,
-   "reversion": 1.0362,
-   "montecarlo": 0.9512,
-   "consensus": 0.9782,
-   "low": 0.7244,
-   "high": 1.4267
+   "arima": 0.8542,
+   "reversion": 0.937,
+   "montecarlo": 0.8532,
+   "consensus": 0.8815,
+   "low": 0.6526,
+   "high": 1.2776
   },
   {
    "date": "2026-12-30",
-   "arima": 0.9472,
-   "reversion": 1.0393,
-   "montecarlo": 0.9496,
-   "consensus": 0.9787,
-   "low": 0.721,
-   "high": 1.4379
+   "arima": 0.8542,
+   "reversion": 0.9402,
+   "montecarlo": 0.8517,
+   "consensus": 0.882,
+   "low": 0.6493,
+   "high": 1.2886
   },
   {
    "date": "2026-12-31",
-   "arima": 0.9472,
-   "reversion": 1.0424,
-   "montecarlo": 0.9484,
-   "consensus": 0.9793,
-   "low": 0.7176,
-   "high": 1.449
+   "arima": 0.8542,
+   "reversion": 0.9435,
+   "montecarlo": 0.8508,
+   "consensus": 0.8828,
+   "low": 0.6487,
+   "high": 1.2995
   },
   {
    "date": "2027-01-01",
-   "arima": 0.9472,
-   "reversion": 1.0455,
-   "montecarlo": 0.9499,
-   "consensus": 0.9809,
-   "low": 0.7144,
-   "high": 1.46
+   "arima": 0.8542,
+   "reversion": 0.9468,
+   "montecarlo": 0.8509,
+   "consensus": 0.884,
+   "low": 0.6434,
+   "high": 1.3104
+  },
+  {
+   "date": "2027-01-02",
+   "arima": 0.8542,
+   "reversion": 0.9501,
+   "montecarlo": 0.8519,
+   "consensus": 0.8854,
+   "low": 0.6428,
+   "high": 1.3211
+  },
+  {
+   "date": "2027-01-03",
+   "arima": 0.8542,
+   "reversion": 0.9534,
+   "montecarlo": 0.8499,
+   "consensus": 0.8858,
+   "low": 0.6379,
+   "high": 1.3318
   }
  ],
  "monthly": [
   {
    "month": "2026-12",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.7176,
-    "max": 1.2502
+    "avg": 0.8542,
+    "min": 0.6534,
+    "max": 1.1166
    },
    "reversion": {
-    "avg": 0.9968,
-    "min": 0.75,
-    "max": 1.449
+    "avg": 0.8989,
+    "min": 0.685,
+    "max": 1.2995
    },
    "montecarlo": {
-    "avg": 0.9488,
-    "min": 0.7186,
-    "max": 1.2583
+    "avg": 0.8516,
+    "min": 0.6487,
+    "max": 1.1185
    },
    "consensus": {
-    "avg": 0.9643,
-    "min": 0.7176,
-    "max": 1.449
+    "avg": 0.8682,
+    "min": 0.6487,
+    "max": 1.2995
    }
   },
   {
    "month": "2027-01",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.6378,
-    "max": 1.4066
+    "avg": 0.8542,
+    "min": 0.5791,
+    "max": 1.2598
    },
    "reversion": {
-    "avg": 1.0914,
-    "min": 0.7359,
-    "max": 1.7554
+    "avg": 0.9954,
+    "min": 0.6769,
+    "max": 1.6048
    },
    "montecarlo": {
-    "avg": 0.9478,
-    "min": 0.6434,
-    "max": 1.4248
+    "avg": 0.8516,
+    "min": 0.571,
+    "max": 1.266
    },
    "consensus": {
-    "avg": 0.9955,
-    "min": 0.6378,
-    "max": 1.7554
+    "avg": 0.9004,
+    "min": 0.571,
+    "max": 1.6048
    }
   },
   {
    "month": "2027-02",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.5876,
-    "max": 1.5269
+    "avg": 0.8542,
+    "min": 0.5329,
+    "max": 1.3691
    },
    "reversion": {
-    "avg": 1.179,
-    "min": 0.7361,
-    "max": 1.9909
+    "avg": 1.0889,
+    "min": 0.6788,
+    "max": 1.8445
    },
    "montecarlo": {
-    "avg": 0.9505,
-    "min": 0.5893,
-    "max": 1.5534
+    "avg": 0.8481,
+    "min": 0.5248,
+    "max": 1.3712
    },
    "consensus": {
-    "avg": 1.0256,
-    "min": 0.5876,
-    "max": 1.9909
+    "avg": 0.9304,
+    "min": 0.5248,
+    "max": 1.8445
    }
   },
   {
    "month": "2027-03",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.5441,
-    "max": 1.6489
+    "avg": 0.8542,
+    "min": 0.4932,
+    "max": 1.4795
    },
    "reversion": {
-    "avg": 1.2624,
-    "min": 0.7455,
-    "max": 2.2207
+    "avg": 1.1785,
+    "min": 0.6936,
+    "max": 2.0826
    },
    "montecarlo": {
-    "avg": 0.9547,
-    "min": 0.5461,
-    "max": 1.6815
+    "avg": 0.8473,
+    "min": 0.484,
+    "max": 1.4891
    },
    "consensus": {
-    "avg": 1.0548,
-    "min": 0.5441,
-    "max": 2.2207
+    "avg": 0.96,
+    "min": 0.484,
+    "max": 2.0826
    }
   },
   {
    "month": "2027-04",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.5097,
-    "max": 1.7603
+    "avg": 0.8542,
+    "min": 0.4617,
+    "max": 1.5801
    },
    "reversion": {
-    "avg": 1.3443,
-    "min": 0.7658,
-    "max": 2.4185
+    "avg": 1.267,
+    "min": 0.7188,
+    "max": 2.2906
    },
    "montecarlo": {
-    "avg": 0.9531,
-    "min": 0.5132,
-    "max": 1.8043
+    "avg": 0.8482,
+    "min": 0.4539,
+    "max": 1.5817
    },
    "consensus": {
-    "avg": 1.0815,
-    "min": 0.5097,
-    "max": 2.4185
+    "avg": 0.9898,
+    "min": 0.4539,
+    "max": 2.2906
    }
   },
   {
    "month": "2027-05",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.4795,
-    "max": 1.871
+    "avg": 0.8542,
+    "min": 0.4343,
+    "max": 1.6801
    },
    "reversion": {
-    "avg": 1.4217,
-    "min": 0.7904,
-    "max": 2.6019
+    "avg": 1.351,
+    "min": 0.7475,
+    "max": 2.4856
    },
    "montecarlo": {
-    "avg": 0.9486,
-    "min": 0.4814,
-    "max": 1.8944
+    "avg": 0.8447,
+    "min": 0.4263,
+    "max": 1.6784
    },
    "consensus": {
-    "avg": 1.1058,
-    "min": 0.4795,
-    "max": 2.6019
+    "avg": 1.0166,
+    "min": 0.4263,
+    "max": 2.4856
    }
   },
   {
    "month": "2027-06",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.4542,
-    "max": 1.9753
+    "avg": 0.8542,
+    "min": 0.4113,
+    "max": 1.7741
    },
    "reversion": {
-    "avg": 1.495,
-    "min": 0.8184,
-    "max": 2.7626
+    "avg": 1.4307,
+    "min": 0.7794,
+    "max": 2.6578
    },
    "montecarlo": {
-    "avg": 0.9449,
-    "min": 0.4534,
-    "max": 2.0013
+    "avg": 0.8409,
+    "min": 0.4032,
+    "max": 1.7785
    },
    "consensus": {
-    "avg": 1.129,
-    "min": 0.4534,
-    "max": 2.7626
+    "avg": 1.0419,
+    "min": 0.4032,
+    "max": 2.6578
    }
   },
   {
    "month": "2027-07",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.4311,
-    "max": 2.081
+    "avg": 0.8542,
+    "min": 0.3903,
+    "max": 1.8694
    },
    "reversion": {
-    "avg": 1.5643,
-    "min": 0.8467,
-    "max": 2.9141
+    "avg": 1.5061,
+    "min": 0.811,
+    "max": 2.8209
    },
    "montecarlo": {
-    "avg": 0.9432,
-    "min": 0.4308,
-    "max": 2.0882
+    "avg": 0.8454,
+    "min": 0.3795,
+    "max": 1.9003
    },
    "consensus": {
-    "avg": 1.1516,
-    "min": 0.4308,
-    "max": 2.9141
+    "avg": 1.0686,
+    "min": 0.3795,
+    "max": 2.8209
    }
   },
   {
    "month": "2027-08",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.4106,
-    "max": 2.1852
+    "avg": 0.8542,
+    "min": 0.3716,
+    "max": 1.9633
    },
    "reversion": {
-    "avg": 1.6312,
-    "min": 0.8765,
-    "max": 3.0533
+    "avg": 1.5788,
+    "min": 0.8439,
+    "max": 2.9712
    },
    "montecarlo": {
-    "avg": 0.95,
-    "min": 0.4087,
-    "max": 2.1744
+    "avg": 0.841,
+    "min": 0.3613,
+    "max": 1.9535
    },
    "consensus": {
-    "avg": 1.1761,
-    "min": 0.4087,
-    "max": 3.0533
+    "avg": 1.0913,
+    "min": 0.3613,
+    "max": 2.9712
    }
   },
   {
    "month": "2027-09",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.3926,
-    "max": 2.2851
+    "avg": 0.8542,
+    "min": 0.3553,
+    "max": 2.0533
    },
    "reversion": {
-    "avg": 1.6938,
-    "min": 0.9062,
-    "max": 3.1783
+    "avg": 1.6467,
+    "min": 0.8764,
+    "max": 3.1061
    },
    "montecarlo": {
-    "avg": 0.9507,
-    "min": 0.3884,
-    "max": 2.3148
+    "avg": 0.8392,
+    "min": 0.3444,
+    "max": 2.0631
    },
    "consensus": {
-    "avg": 1.1972,
-    "min": 0.3884,
-    "max": 3.1783
+    "avg": 1.1134,
+    "min": 0.3444,
+    "max": 3.1061
    }
   },
   {
    "month": "2027-10",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.3757,
-    "max": 2.3878
+    "avg": 0.8542,
+    "min": 0.34,
+    "max": 2.1458
    },
    "reversion": {
-    "avg": 1.7536,
-    "min": 0.9347,
-    "max": 3.2992
+    "avg": 1.7113,
+    "min": 0.9074,
+    "max": 3.2365
    },
    "montecarlo": {
-    "avg": 0.9558,
-    "min": 0.3803,
-    "max": 2.414
+    "avg": 0.8458,
+    "min": 0.332,
+    "max": 2.1599
    },
    "consensus": {
-    "avg": 1.2189,
-    "min": 0.3757,
-    "max": 3.2992
+    "avg": 1.1371,
+    "min": 0.332,
+    "max": 3.2365
    }
   },
   {
    "month": "2027-11",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.3608,
-    "max": 2.4868
+    "avg": 0.8542,
+    "min": 0.3265,
+    "max": 2.235
    },
    "reversion": {
-    "avg": 1.811,
-    "min": 0.9637,
-    "max": 3.4096
+    "avg": 1.773,
+    "min": 0.9387,
+    "max": 3.3553
    },
    "montecarlo": {
-    "avg": 0.9568,
-    "min": 0.3666,
-    "max": 2.5182
+    "avg": 0.8508,
+    "min": 0.3183,
+    "max": 2.2583
    },
    "consensus": {
-    "avg": 1.2383,
-    "min": 0.3608,
-    "max": 3.4096
+    "avg": 1.1593,
+    "min": 0.3183,
+    "max": 3.3553
    }
   },
   {
    "month": "2027-12",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.3465,
-    "max": 2.5889
+    "avg": 0.8542,
+    "min": 0.3136,
+    "max": 2.3269
    },
    "reversion": {
-    "avg": 1.8663,
-    "min": 0.9913,
-    "max": 3.5182
+    "avg": 1.8322,
+    "min": 0.9682,
+    "max": 3.4716
    },
    "montecarlo": {
-    "avg": 0.9575,
-    "min": 0.3532,
-    "max": 2.6431
+    "avg": 0.8501,
+    "min": 0.3068,
+    "max": 2.3648
    },
    "consensus": {
-    "avg": 1.257,
-    "min": 0.3465,
-    "max": 3.5182
+    "avg": 1.1788,
+    "min": 0.3068,
+    "max": 3.4716
    }
   },
   {
    "month": "2028-01",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.3334,
-    "max": 2.6911
+    "avg": 0.8542,
+    "min": 0.3016,
+    "max": 2.4189
    },
    "reversion": {
-    "avg": 1.9206,
-    "min": 1.0193,
-    "max": 3.6222
+    "avg": 1.8901,
+    "min": 0.9981,
+    "max": 3.5826
    },
    "montecarlo": {
-    "avg": 0.9596,
-    "min": 0.3358,
-    "max": 2.6934
+    "avg": 0.8525,
+    "min": 0.2929,
+    "max": 2.4407
    },
    "consensus": {
-    "avg": 1.2758,
-    "min": 0.3334,
-    "max": 3.6222
+    "avg": 1.1989,
+    "min": 0.2929,
+    "max": 3.5826
    }
   },
   {
    "month": "2028-02",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.3219,
-    "max": 2.7868
+    "avg": 0.8542,
+    "min": 0.2913,
+    "max": 2.5051
    },
    "reversion": {
-    "avg": 1.9718,
-    "min": 1.0468,
-    "max": 3.7162
+    "avg": 1.9443,
+    "min": 1.0272,
+    "max": 3.6824
    },
    "montecarlo": {
-    "avg": 0.9564,
-    "min": 0.3242,
-    "max": 2.7861
+    "avg": 0.8492,
+    "min": 0.284,
+    "max": 2.5706
    },
    "consensus": {
-    "avg": 1.2918,
-    "min": 0.3219,
-    "max": 3.7162
+    "avg": 1.2159,
+    "min": 0.284,
+    "max": 3.6824
    }
   },
   {
    "month": "2028-03",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.3105,
-    "max": 2.8894
+    "avg": 0.8542,
+    "min": 0.2809,
+    "max": 2.5974
    },
    "reversion": {
-    "avg": 2.0218,
-    "min": 1.0722,
-    "max": 3.8139
+    "avg": 1.997,
+    "min": 1.0539,
+    "max": 3.7856
    },
    "montecarlo": {
-    "avg": 0.9574,
-    "min": 0.3148,
-    "max": 2.9363
+    "avg": 0.8502,
+    "min": 0.2763,
+    "max": 2.6801
    },
    "consensus": {
-    "avg": 1.3088,
-    "min": 0.3105,
-    "max": 3.8139
+    "avg": 1.2338,
+    "min": 0.2763,
+    "max": 3.7856
    }
   },
   {
    "month": "2028-04",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.3002,
-    "max": 2.989
+    "avg": 0.8542,
+    "min": 0.2715,
+    "max": 2.6871
    },
    "reversion": {
-    "avg": 2.0716,
-    "min": 1.0989,
-    "max": 3.9063
+    "avg": 2.0493,
+    "min": 1.0819,
+    "max": 3.8827
    },
    "montecarlo": {
-    "avg": 0.9551,
-    "min": 0.3066,
-    "max": 3.0311
+    "avg": 0.8503,
+    "min": 0.269,
+    "max": 2.7557
    },
    "consensus": {
-    "avg": 1.3246,
-    "min": 0.3002,
-    "max": 3.9063
+    "avg": 1.2513,
+    "min": 0.269,
+    "max": 3.8827
    }
   },
   {
    "month": "2028-05",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.2901,
-    "max": 3.0924
+    "avg": 0.8542,
+    "min": 0.2624,
+    "max": 2.7801
    },
    "reversion": {
-    "avg": 2.1207,
-    "min": 1.1245,
-    "max": 4.0001
+    "avg": 2.1006,
+    "min": 1.1086,
+    "max": 3.9809
    },
    "montecarlo": {
-    "avg": 0.9549,
-    "min": 0.3004,
-    "max": 3.1365
+    "avg": 0.8541,
+    "min": 0.2556,
+    "max": 2.8554
    },
    "consensus": {
-    "avg": 1.341,
-    "min": 0.2901,
-    "max": 4.0001
+    "avg": 1.2696,
+    "min": 0.2556,
+    "max": 3.9809
    }
   },
   {
    "month": "2028-06",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.281,
-    "max": 3.193
+    "avg": 0.8542,
+    "min": 0.2542,
+    "max": 2.8707
    },
    "reversion": {
-    "avg": 2.1693,
-    "min": 1.1508,
-    "max": 4.0897
+    "avg": 2.151,
+    "min": 1.1357,
+    "max": 4.0742
    },
    "montecarlo": {
-    "avg": 0.9506,
-    "min": 0.2832,
-    "max": 3.2539
+    "avg": 0.8569,
+    "min": 0.2539,
+    "max": 2.9441
    },
    "consensus": {
-    "avg": 1.3557,
-    "min": 0.281,
-    "max": 4.0897
+    "avg": 1.2874,
+    "min": 0.2539,
+    "max": 4.0742
    }
   },
   {
    "month": "2028-07",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.2721,
-    "max": 3.2975
+    "avg": 0.8542,
+    "min": 0.2461,
+    "max": 2.9647
    },
    "reversion": {
-    "avg": 2.2175,
-    "min": 1.176,
-    "max": 4.1816
+    "avg": 2.2009,
+    "min": 1.1618,
+    "max": 4.1694
    },
    "montecarlo": {
-    "avg": 0.9524,
-    "min": 0.274,
-    "max": 3.3284
+    "avg": 0.8514,
+    "min": 0.2479,
+    "max": 3.0539
    },
    "consensus": {
-    "avg": 1.3724,
-    "min": 0.2721,
-    "max": 4.1816
+    "avg": 1.3021,
+    "min": 0.2461,
+    "max": 4.1694
    }
   },
   {
    "month": "2028-08",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.2637,
-    "max": 3.4027
+    "avg": 0.8542,
+    "min": 0.2385,
+    "max": 3.0594
    },
    "reversion": {
-    "avg": 2.2663,
-    "min": 1.202,
-    "max": 4.273
+    "avg": 2.2511,
+    "min": 1.1884,
+    "max": 4.2638
    },
    "montecarlo": {
-    "avg": 0.9526,
-    "min": 0.2661,
-    "max": 3.4235
+    "avg": 0.853,
+    "min": 0.2417,
+    "max": 3.168
    },
    "consensus": {
-    "avg": 1.3887,
-    "min": 0.2637,
-    "max": 4.273
+    "avg": 1.3194,
+    "min": 0.2385,
+    "max": 4.2638
    }
   },
   {
    "month": "2028-09",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.256,
-    "max": 3.5052
+    "avg": 0.8542,
+    "min": 0.2315,
+    "max": 3.1516
    },
    "reversion": {
-    "avg": 2.3142,
-    "min": 1.2279,
-    "max": 4.3613
+    "avg": 2.3002,
+    "min": 1.215,
+    "max": 4.3547
    },
    "montecarlo": {
-    "avg": 0.95,
-    "min": 0.2573,
-    "max": 3.5864
+    "avg": 0.8529,
+    "min": 0.2341,
+    "max": 3.247
    },
    "consensus": {
-    "avg": 1.4038,
-    "min": 0.256,
-    "max": 4.3613
+    "avg": 1.3358,
+    "min": 0.2315,
+    "max": 4.3547
    }
   },
   {
    "month": "2028-10",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.2484,
-    "max": 3.6118
+    "avg": 0.8542,
+    "min": 0.2247,
+    "max": 3.2475
    },
    "reversion": {
-    "avg": 2.3622,
-    "min": 1.2531,
-    "max": 4.4527
+    "avg": 2.3492,
+    "min": 1.2406,
+    "max": 4.4483
    },
    "montecarlo": {
-    "avg": 0.9491,
-    "min": 0.2536,
-    "max": 3.6758
+    "avg": 0.8524,
+    "min": 0.2264,
+    "max": 3.313
    },
    "consensus": {
-    "avg": 1.4195,
-    "min": 0.2484,
-    "max": 4.4527
+    "avg": 1.352,
+    "min": 0.2247,
+    "max": 4.4483
    }
   },
   {
    "month": "2028-11",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.2414,
-    "max": 3.7158
+    "avg": 0.8542,
+    "min": 0.2184,
+    "max": 3.3411
    },
    "reversion": {
-    "avg": 2.4103,
-    "min": 1.2792,
-    "max": 4.5415
+    "avg": 2.3983,
+    "min": 1.2671,
+    "max": 4.5391
    },
    "montecarlo": {
-    "avg": 0.9494,
-    "min": 0.2494,
-    "max": 3.7884
+    "avg": 0.8472,
+    "min": 0.217,
+    "max": 3.4125
    },
    "consensus": {
-    "avg": 1.4356,
-    "min": 0.2414,
-    "max": 4.5415
+    "avg": 1.3665,
+    "min": 0.217,
+    "max": 4.5391
    }
   },
   {
    "month": "2028-12",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.2346,
-    "max": 3.824
+    "avg": 0.8542,
+    "min": 0.2122,
+    "max": 3.4384
    },
    "reversion": {
-    "avg": 2.4587,
-    "min": 1.3046,
-    "max": 4.6338
+    "avg": 2.4475,
+    "min": 1.2928,
+    "max": 4.6331
    },
    "montecarlo": {
-    "avg": 0.9577,
-    "min": 0.2417,
-    "max": 3.8948
+    "avg": 0.8489,
+    "min": 0.212,
+    "max": 3.5171
    },
    "consensus": {
-    "avg": 1.4546,
-    "min": 0.2346,
-    "max": 4.6338
+    "avg": 1.3835,
+    "min": 0.212,
+    "max": 4.6331
    }
   },
   {
    "month": "2029-01",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.2281,
-    "max": 3.9332
+    "avg": 0.8542,
+    "min": 0.2063,
+    "max": 3.5366
    },
    "reversion": {
-    "avg": 2.5083,
-    "min": 1.331,
-    "max": 4.7268
+    "avg": 2.4977,
+    "min": 1.3195,
+    "max": 4.7277
    },
    "montecarlo": {
-    "avg": 0.9618,
-    "min": 0.2382,
-    "max": 4.0171
+    "avg": 0.8423,
+    "min": 0.203,
+    "max": 3.5991
    },
    "consensus": {
-    "avg": 1.4724,
-    "min": 0.2281,
-    "max": 4.7268
+    "avg": 1.3981,
+    "min": 0.203,
+    "max": 4.7277
    }
   },
   {
    "month": "2029-02",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.2225,
-    "max": 4.0325
+    "avg": 0.8542,
+    "min": 0.2012,
+    "max": 3.626
    },
    "reversion": {
-    "avg": 2.5559,
-    "min": 1.3576,
-    "max": 4.8116
+    "avg": 2.5458,
+    "min": 1.3464,
+    "max": 4.8136
    },
    "montecarlo": {
-    "avg": 0.9713,
-    "min": 0.2317,
-    "max": 4.1223
+    "avg": 0.8366,
+    "min": 0.1986,
+    "max": 3.7108
    },
    "consensus": {
-    "avg": 1.4915,
-    "min": 0.2225,
-    "max": 4.8116
+    "avg": 1.4122,
+    "min": 0.1986,
+    "max": 4.8136
    }
   },
   {
    "month": "2029-03",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.2165,
-    "max": 4.1434
+    "avg": 0.8542,
+    "min": 0.1958,
+    "max": 3.7257
    },
    "reversion": {
-    "avg": 2.6039,
-    "min": 1.3819,
-    "max": 4.9064
+    "avg": 2.5943,
+    "min": 1.3708,
+    "max": 4.9097
    },
    "montecarlo": {
-    "avg": 0.9801,
-    "min": 0.2254,
-    "max": 4.3131
+    "avg": 0.8388,
+    "min": 0.1909,
+    "max": 3.813
    },
    "consensus": {
-    "avg": 1.5104,
-    "min": 0.2165,
-    "max": 4.9064
+    "avg": 1.4291,
+    "min": 0.1909,
+    "max": 4.9097
    }
   },
   {
    "month": "2029-04",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.211,
-    "max": 4.2516
+    "avg": 0.8542,
+    "min": 0.1908,
+    "max": 3.8231
    },
    "reversion": {
-    "avg": 2.6542,
-    "min": 1.4091,
-    "max": 4.9992
+    "avg": 2.6449,
+    "min": 1.3981,
+    "max": 5.0035
    },
    "montecarlo": {
-    "avg": 0.9792,
-    "min": 0.2196,
-    "max": 4.4248
+    "avg": 0.8462,
+    "min": 0.1886,
+    "max": 3.9245
    },
    "consensus": {
-    "avg": 1.5268,
-    "min": 0.211,
-    "max": 4.9992
+    "avg": 1.4484,
+    "min": 0.1886,
+    "max": 5.0035
    }
   },
   {
    "month": "2029-05",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.2056,
-    "max": 4.3644
+    "avg": 0.8542,
+    "min": 0.1859,
+    "max": 3.9245
    },
    "reversion": {
-    "avg": 2.705,
-    "min": 1.4357,
-    "max": 5.0963
+    "avg": 2.6961,
+    "min": 1.4248,
+    "max": 5.1016
    },
    "montecarlo": {
-    "avg": 0.9807,
-    "min": 0.2138,
-    "max": 4.5671
+    "avg": 0.8464,
+    "min": 0.1837,
+    "max": 3.9261
    },
    "consensus": {
-    "avg": 1.5443,
-    "min": 0.2056,
-    "max": 5.0963
+    "avg": 1.4655,
+    "min": 0.1837,
+    "max": 5.1016
    }
   },
   {
    "month": "2029-06",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.2005,
-    "max": 4.4746
+    "avg": 0.8542,
+    "min": 0.1813,
+    "max": 4.0236
    },
    "reversion": {
-    "avg": 2.7566,
-    "min": 1.4636,
-    "max": 5.1916
+    "avg": 2.7479,
+    "min": 1.4527,
+    "max": 5.1977
    },
    "montecarlo": {
-    "avg": 0.9646,
-    "min": 0.2028,
-    "max": 4.5876
+    "avg": 0.8466,
+    "min": 0.1797,
+    "max": 4.044
    },
    "consensus": {
-    "avg": 1.5561,
-    "min": 0.2005,
-    "max": 5.1916
+    "avg": 1.4829,
+    "min": 0.1797,
+    "max": 5.1977
    }
   },
   {
    "month": "2029-07",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1955,
-    "max": 4.5894
+    "avg": 0.8542,
+    "min": 0.1768,
+    "max": 4.1269
    },
    "reversion": {
-    "avg": 2.8088,
-    "min": 1.4909,
-    "max": 5.2914
+    "avg": 2.8003,
+    "min": 1.48,
+    "max": 5.2983
    },
    "montecarlo": {
-    "avg": 0.9613,
-    "min": 0.2013,
-    "max": 4.7831
+    "avg": 0.8493,
+    "min": 0.1728,
+    "max": 4.0846
    },
    "consensus": {
-    "avg": 1.5724,
-    "min": 0.1955,
-    "max": 5.2914
+    "avg": 1.5013,
+    "min": 0.1728,
+    "max": 5.2983
    }
   },
   {
    "month": "2029-08",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1907,
-    "max": 4.7053
+    "avg": 0.8542,
+    "min": 0.1724,
+    "max": 4.2311
    },
    "reversion": {
-    "avg": 2.8627,
-    "min": 1.5196,
-    "max": 5.3928
+    "avg": 2.8544,
+    "min": 1.5086,
+    "max": 5.4003
    },
    "montecarlo": {
-    "avg": 0.9703,
-    "min": 0.195,
-    "max": 4.9547
+    "avg": 0.8453,
+    "min": 0.1676,
+    "max": 4.1336
    },
    "consensus": {
-    "avg": 1.5934,
-    "min": 0.1907,
-    "max": 5.3928
+    "avg": 1.5179,
+    "min": 0.1676,
+    "max": 5.4003
    }
   },
   {
    "month": "2029-09",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1862,
-    "max": 4.8185
+    "avg": 0.8542,
+    "min": 0.1684,
+    "max": 4.3329
    },
    "reversion": {
-    "avg": 2.9166,
-    "min": 1.5487,
-    "max": 5.4924
+    "avg": 2.9083,
+    "min": 1.5377,
+    "max": 5.5005
    },
    "montecarlo": {
-    "avg": 0.9815,
-    "min": 0.1918,
-    "max": 4.9998
+    "avg": 0.8423,
+    "min": 0.1626,
+    "max": 4.2829
    },
    "consensus": {
-    "avg": 1.6151,
-    "min": 0.1862,
-    "max": 5.4924
+    "avg": 1.5349,
+    "min": 0.1626,
+    "max": 5.5005
    }
   },
   {
    "month": "2029-10",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1817,
-    "max": 4.9365
+    "avg": 0.8542,
+    "min": 0.1644,
+    "max": 4.4391
    },
    "reversion": {
-    "avg": 2.9713,
-    "min": 1.5773,
-    "max": 5.597
+    "avg": 2.9631,
+    "min": 1.5662,
+    "max": 5.6056
    },
    "montecarlo": {
-    "avg": 0.9903,
-    "min": 0.1829,
-    "max": 5.1051
+    "avg": 0.8428,
+    "min": 0.1577,
+    "max": 4.4582
    },
    "consensus": {
-    "avg": 1.6363,
-    "min": 0.1817,
-    "max": 5.597
+    "avg": 1.5534,
+    "min": 0.1577,
+    "max": 5.6056
    }
   },
   {
    "month": "2029-11",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1776,
-    "max": 5.0518
+    "avg": 0.8542,
+    "min": 0.1606,
+    "max": 4.5428
    },
    "reversion": {
-    "avg": 3.0269,
-    "min": 1.6073,
-    "max": 5.6999
+    "avg": 3.0187,
+    "min": 1.5961,
+    "max": 5.7089
    },
    "montecarlo": {
-    "avg": 0.9907,
-    "min": 0.1826,
-    "max": 5.2787
+    "avg": 0.8464,
+    "min": 0.1546,
+    "max": 4.5401
    },
    "consensus": {
-    "avg": 1.6549,
-    "min": 0.1776,
-    "max": 5.6999
+    "avg": 1.5731,
+    "min": 0.1546,
+    "max": 5.7089
    }
   },
   {
    "month": "2029-12",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1735,
-    "max": 5.1721
+    "avg": 0.8542,
+    "min": 0.1569,
+    "max": 4.651
    },
    "reversion": {
-    "avg": 3.0834,
-    "min": 1.6369,
-    "max": 5.808
+    "avg": 3.0752,
+    "min": 1.6255,
+    "max": 5.8174
    },
    "montecarlo": {
-    "avg": 0.9953,
-    "min": 0.1791,
-    "max": 5.4659
+    "avg": 0.8407,
+    "min": 0.1487,
+    "max": 4.6934
    },
    "consensus": {
-    "avg": 1.6753,
-    "min": 0.1735,
-    "max": 5.808
+    "avg": 1.59,
+    "min": 0.1487,
+    "max": 5.8174
    }
   },
   {
    "month": "2030-01",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1695,
-    "max": 5.2935
+    "avg": 0.8542,
+    "min": 0.1533,
+    "max": 4.7602
    },
    "reversion": {
-    "avg": 3.1418,
-    "min": 1.6679,
-    "max": 5.9179
+    "avg": 3.1335,
+    "min": 1.6564,
+    "max": 5.9277
    },
    "montecarlo": {
-    "avg": 0.9938,
-    "min": 0.1769,
-    "max": 5.55
+    "avg": 0.845,
+    "min": 0.146,
+    "max": 4.8347
    },
    "consensus": {
-    "avg": 1.6943,
-    "min": 0.1695,
-    "max": 5.9179
+    "avg": 1.6109,
+    "min": 0.146,
+    "max": 5.9277
    }
   },
   {
    "month": "2030-02",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.166,
-    "max": 5.4042
+    "avg": 0.8542,
+    "min": 0.1501,
+    "max": 4.8597
    },
    "reversion": {
-    "avg": 3.1983,
-    "min": 1.6995,
-    "max": 6.0188
+    "avg": 3.19,
+    "min": 1.6878,
+    "max": 6.0289
    },
    "montecarlo": {
-    "avg": 0.9989,
-    "min": 0.1698,
-    "max": 5.7
+    "avg": 0.8437,
+    "min": 0.1438,
+    "max": 4.9628
    },
    "consensus": {
-    "avg": 1.7148,
-    "min": 0.166,
-    "max": 6.0188
+    "avg": 1.6293,
+    "min": 0.1438,
+    "max": 6.0289
    }
   },
   {
    "month": "2030-03",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1623,
-    "max": 5.5279
+    "avg": 0.8542,
+    "min": 0.1468,
+    "max": 4.9709
    },
    "reversion": {
-    "avg": 3.2557,
-    "min": 1.7285,
-    "max": 6.1324
+    "avg": 3.2473,
+    "min": 1.7166,
+    "max": 6.1428
    },
    "montecarlo": {
-    "avg": 1.0036,
-    "min": 0.1677,
-    "max": 5.8003
+    "avg": 0.843,
+    "min": 0.141,
+    "max": 5.0061
    },
    "consensus": {
-    "avg": 1.7355,
-    "min": 0.1623,
-    "max": 6.1324
+    "avg": 1.6482,
+    "min": 0.141,
+    "max": 6.1428
    }
   },
   {
    "month": "2030-04",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1588,
-    "max": 5.6487
+    "avg": 0.8542,
+    "min": 0.1436,
+    "max": 5.0796
    },
    "reversion": {
-    "avg": 3.3162,
-    "min": 1.7611,
-    "max": 6.2443
+    "avg": 3.3077,
+    "min": 1.7491,
+    "max": 6.2549
    },
    "montecarlo": {
-    "avg": 1.0092,
-    "min": 0.1647,
-    "max": 5.9496
+    "avg": 0.8428,
+    "min": 0.1355,
+    "max": 5.1496
    },
    "consensus": {
-    "avg": 1.7575,
-    "min": 0.1588,
-    "max": 6.2443
+    "avg": 1.6682,
+    "min": 0.1355,
+    "max": 6.2549
    }
   },
   {
    "month": "2030-05",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1554,
-    "max": 5.7748
+    "avg": 0.8542,
+    "min": 0.1405,
+    "max": 5.193
    },
    "reversion": {
-    "avg": 3.3777,
-    "min": 1.7932,
-    "max": 6.3619
+    "avg": 3.369,
+    "min": 1.781,
+    "max": 6.3728
    },
    "montecarlo": {
-    "avg": 1.0105,
-    "min": 0.163,
-    "max": 6.1395
+    "avg": 0.8501,
+    "min": 0.1303,
+    "max": 5.3325
    },
    "consensus": {
-    "avg": 1.7784,
-    "min": 0.1554,
-    "max": 6.3619
+    "avg": 1.6911,
+    "min": 0.1303,
+    "max": 6.3728
    }
   },
   {
    "month": "2030-06",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1521,
-    "max": 5.898
+    "avg": 0.8542,
+    "min": 0.1376,
+    "max": 5.3038
    },
    "reversion": {
-    "avg": 3.4402,
-    "min": 1.827,
-    "max": 6.4778
+    "avg": 3.4314,
+    "min": 1.8146,
+    "max": 6.4889
    },
    "montecarlo": {
-    "avg": 1.002,
-    "min": 0.157,
-    "max": 6.2694
+    "avg": 0.8597,
+    "min": 0.1302,
+    "max": 5.4686
    },
    "consensus": {
-    "avg": 1.7965,
-    "min": 0.1521,
-    "max": 6.4778
+    "avg": 1.7151,
+    "min": 0.1302,
+    "max": 6.4889
    }
   },
   {
    "month": "2030-07",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1489,
-    "max": 6.0266
+    "avg": 0.8542,
+    "min": 0.1346,
+    "max": 5.4194
    },
    "reversion": {
-    "avg": 3.5039,
-    "min": 1.8603,
-    "max": 6.5996
+    "avg": 3.495,
+    "min": 1.8476,
+    "max": 6.611
    },
    "montecarlo": {
-    "avg": 1.0,
-    "min": 0.1528,
-    "max": 6.2999
+    "avg": 0.8578,
+    "min": 0.13,
+    "max": 5.5789
    },
    "consensus": {
-    "avg": 1.817,
-    "min": 0.1489,
-    "max": 6.5996
+    "avg": 1.7357,
+    "min": 0.13,
+    "max": 6.611
    }
   },
   {
    "month": "2030-08",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1457,
-    "max": 6.1564
+    "avg": 0.8542,
+    "min": 0.1318,
+    "max": 5.5361
    },
    "reversion": {
-    "avg": 3.5698,
-    "min": 1.8952,
-    "max": 6.7237
+    "avg": 3.5607,
+    "min": 1.8824,
+    "max": 6.7352
    },
    "montecarlo": {
-    "avg": 1.0058,
-    "min": 0.1498,
-    "max": 6.4615
+    "avg": 0.8519,
+    "min": 0.125,
+    "max": 5.7093
    },
    "consensus": {
-    "avg": 1.8409,
-    "min": 0.1457,
-    "max": 6.7237
+    "avg": 1.7556,
+    "min": 0.125,
+    "max": 6.7352
    }
   },
   {
    "month": "2030-09",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1428,
-    "max": 6.2832
+    "avg": 0.8542,
+    "min": 0.1291,
+    "max": 5.6502
    },
    "reversion": {
-    "avg": 3.6358,
-    "min": 1.9309,
-    "max": 6.846
+    "avg": 3.6265,
+    "min": 1.9177,
+    "max": 6.8577
    },
    "montecarlo": {
-    "avg": 1.0127,
-    "min": 0.1467,
-    "max": 6.5666
+    "avg": 0.8533,
+    "min": 0.1225,
+    "max": 5.8492
    },
    "consensus": {
-    "avg": 1.8652,
-    "min": 0.1428,
-    "max": 6.846
+    "avg": 1.778,
+    "min": 0.1225,
+    "max": 6.8577
    }
   },
   {
    "month": "2030-10",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1398,
-    "max": 6.4156
+    "avg": 0.8542,
+    "min": 0.1265,
+    "max": 5.7692
    },
    "reversion": {
-    "avg": 3.703,
-    "min": 1.966,
-    "max": 6.9746
+    "avg": 3.6935,
+    "min": 1.9526,
+    "max": 6.9864
    },
    "montecarlo": {
-    "avg": 1.0213,
-    "min": 0.143,
-    "max": 6.6971
+    "avg": 0.8578,
+    "min": 0.1201,
+    "max": 5.9835
    },
    "consensus": {
-    "avg": 1.8905,
-    "min": 0.1398,
-    "max": 6.9746
+    "avg": 1.8018,
+    "min": 0.1201,
+    "max": 6.9864
    }
   },
   {
    "month": "2030-11",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1371,
-    "max": 6.5449
+    "avg": 0.8542,
+    "min": 0.124,
+    "max": 5.8855
    },
    "reversion": {
-    "avg": 3.7714,
-    "min": 2.0029,
-    "max": 7.1013
+    "avg": 3.7617,
+    "min": 1.9893,
+    "max": 7.1133
    },
    "montecarlo": {
-    "avg": 1.0155,
-    "min": 0.1409,
-    "max": 6.8137
+    "avg": 0.8592,
+    "min": 0.1192,
+    "max": 6.1523
    },
    "consensus": {
-    "avg": 1.9114,
-    "min": 0.1371,
-    "max": 7.1013
+    "avg": 1.8251,
+    "min": 0.1192,
+    "max": 7.1133
    }
   },
   {
    "month": "2030-12",
    "arima": {
-    "avg": 0.9472,
-    "min": 0.1343,
-    "max": 6.6799
+    "avg": 0.8542,
+    "min": 0.1215,
+    "max": 6.0068
    },
    "reversion": {
-    "avg": 3.8411,
-    "min": 2.0393,
-    "max": 7.2346
+    "avg": 3.8312,
+    "min": 2.0254,
+    "max": 7.2468
    },
    "montecarlo": {
-    "avg": 1.0208,
-    "min": 0.1384,
-    "max": 6.9924
+    "avg": 0.8619,
+    "min": 0.1146,
+    "max": 6.1149
    },
    "consensus": {
-    "avg": 1.9364,
-    "min": 0.1343,
-    "max": 7.2346
+    "avg": 1.8491,
+    "min": 0.1146,
+    "max": 7.2468
    }
   }
  ],
  "yearly": [
   {
    "year": 2031,
-   "reversion": 4.3339,
-   "montecarlo": 1.0282,
-   "consensus": 2.681,
-   "p10": 0.1244,
-   "p90": 8.0898
+   "reversion": 4.3222,
+   "montecarlo": 0.8688,
+   "consensus": 2.5955,
+   "p10": 0.1027,
+   "p90": 8.1025
   },
   {
    "year": 2032,
-   "reversion": 5.3952,
-   "montecarlo": 1.0509,
-   "consensus": 3.2231,
-   "p10": 0.1028,
-   "p90": 10.1964
+   "reversion": 5.3794,
+   "montecarlo": 0.8401,
+   "consensus": 3.1097,
+   "p10": 0.0842,
+   "p90": 10.0842
   },
   {
    "year": 2033,
-   "reversion": 6.7159,
-   "montecarlo": 1.0732,
-   "consensus": 3.8946,
-   "p10": 0.0867,
-   "p90": 12.5961
+   "reversion": 6.6945,
+   "montecarlo": 0.8526,
+   "consensus": 3.7735,
+   "p10": 0.0687,
+   "p90": 12.5496
   },
   {
    "year": 2034,
-   "reversion": 8.3575,
-   "montecarlo": 1.0864,
-   "consensus": 4.7219,
-   "p10": 0.0746,
-   "p90": 15.6372
+   "reversion": 8.3287,
+   "montecarlo": 0.8598,
+   "consensus": 4.5942,
+   "p10": 0.0574,
+   "p90": 15.6131
   },
   {
    "year": 2035,
-   "reversion": 10.4003,
-   "montecarlo": 1.1075,
-   "consensus": 5.7539,
-   "p10": 0.0665,
-   "p90": 19.4135
+   "reversion": 10.3618,
+   "montecarlo": 0.8772,
+   "consensus": 5.6195,
+   "p10": 0.0483,
+   "p90": 19.4243
   }
  ],
  "accuracy": {
   "arima": {
-   "mape_1d": 1.86,
-   "mape_7d": 5.56,
-   "mape_30d": 13.35,
+   "mape_1d": 2.04,
+   "mape_7d": 5.43,
+   "mape_30d": 13.99,
    "basis": "walk-forward",
    "samples": 50
   },
   "reversion": {
-   "mape_1d": 1.85,
-   "mape_7d": 5.84,
-   "mape_30d": 15.18,
+   "mape_1d": 2.08,
+   "mape_7d": 5.71,
+   "mape_30d": 15.4,
    "basis": "walk-forward",
    "samples": 50
   },
   "montecarlo": {
-   "mape_1d": 1.84,
-   "mape_7d": 5.58,
-   "mape_30d": 13.57,
+   "mape_1d": 2.06,
+   "mape_7d": 5.43,
+   "mape_30d": 14.17,
    "basis": "walk-forward",
    "samples": 50
   },
   "consensus": {
-   "mape_1d": 1.85,
-   "mape_7d": 5.64,
-   "mape_30d": 13.92,
+   "mape_1d": 2.06,
+   "mape_7d": 5.5,
+   "mape_30d": 14.4,
    "basis": "walk-forward",
    "samples": 50
   }
