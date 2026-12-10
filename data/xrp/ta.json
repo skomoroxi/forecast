@@ -1,24 +1,24 @@
 {
  "asset": "xrp",
- "generated_at": "2026-12-09T12:44:52Z",
- "run_date": "2026-12-09",
+ "generated_at": "2026-12-10T15:23:03Z",
+ "run_date": "2026-12-10",
  "ohlc_basis": "actual",
  "timeframes": {
   "daily": {
-   "bar_date": "2026-12-08",
-   "close": 0.7892,
+   "bar_date": "2026-12-09",
+   "close": 0.8153,
    "oscillators": [
     {
      "name": "rsi_14",
-     "value": 28.9559,
-     "action": "oversold",
+     "value": 34.2963,
+     "action": "sell",
      "signal_line": null,
      "plus_di": null,
      "minus_di": null
     },
     {
      "name": "stoch_9_6",
-     "value": 31.8629,
+     "value": 39.1108,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -26,31 +26,31 @@
     },
     {
      "name": "stochrsi_14",
-     "value": 62.2217,
-     "action": "buy",
+     "value": 91.6127,
+     "action": "overbought",
      "signal_line": null,
      "plus_di": null,
      "minus_di": null
     },
     {
      "name": "macd_12_26",
-     "value": -0.079,
+     "value": -0.0751,
      "action": "sell",
-     "signal_line": -0.0739,
+     "signal_line": -0.0741,
      "plus_di": null,
      "minus_di": null
     },
     {
      "name": "adx_14",
-     "value": 38.9559,
+     "value": 38.6684,
      "action": "sell",
      "signal_line": null,
-     "plus_di": 14.08,
-     "minus_di": 36.49
+     "plus_di": 16.48,
+     "minus_di": 34.17
     },
     {
      "name": "williams_r_14",
-     "value": -58.0721,
+     "value": -50.4248,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -58,7 +58,7 @@
     },
     {
      "name": "cci_14",
-     "value": -70.4862,
+     "value": -47.0458,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -66,7 +66,7 @@
     },
     {
      "name": "atr_14",
-     "value": 0.0614,
+     "value": 0.0609,
      "action": "high_volatility",
      "signal_line": null,
      "plus_di": null,
@@ -74,7 +74,7 @@
     },
     {
      "name": "highs_lows_14",
-     "value": -0.0226,
+     "value": -0.0095,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -82,7 +82,7 @@
     },
     {
      "name": "ultimate_oscillator",
-     "value": 40.3946,
+     "value": 42.5338,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -90,7 +90,7 @@
     },
     {
      "name": "roc_12",
-     "value": -16.3806,
+     "value": -14.0795,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -98,7 +98,7 @@
     },
     {
      "name": "bull_bear_power_13",
-     "value": -0.1039,
+     "value": -0.069,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -109,123 +109,123 @@
     {
      "period": 5,
      "simple": {
-      "value": 0.764,
+      "value": 0.78,
       "action": "buy"
      },
      "exponential": {
-      "value": 0.7931,
-      "action": "sell"
+      "value": 0.8005,
+      "action": "buy"
      }
     },
     {
      "period": 10,
      "simple": {
-      "value": 0.8428,
+      "value": 0.8304,
       "action": "sell"
      },
      "exponential": {
-      "value": 0.8274,
+      "value": 0.8252,
       "action": "sell"
      }
     },
     {
      "period": 20,
      "simple": {
-      "value": 0.8898,
+      "value": 0.8826,
       "action": "sell"
      },
      "exponential": {
-      "value": 0.8864,
+      "value": 0.8796,
       "action": "sell"
      }
     },
     {
      "period": 50,
      "simple": {
-      "value": 1.0642,
+      "value": 1.0538,
       "action": "sell"
      },
      "exponential": {
-      "value": 1.0254,
+      "value": 1.0172,
       "action": "sell"
      }
     },
     {
      "period": 100,
      "simple": {
-      "value": 1.2393,
+      "value": 1.2337,
       "action": "sell"
      },
      "exponential": {
-      "value": 1.1331,
+      "value": 1.1268,
       "action": "sell"
      }
     },
     {
      "period": 200,
      "simple": {
-      "value": 1.197,
+      "value": 1.1943,
       "action": "sell"
      },
      "exponential": {
-      "value": 1.2432,
+      "value": 1.239,
       "action": "sell"
      }
     }
    ],
    "pivots": {
     "classic": {
-     "s3": 0.7546,
-     "s2": 0.7683,
-     "s1": 0.7788,
-     "p": 0.7925,
-     "r1": 0.803,
-     "r2": 0.8167,
-     "r3": 0.8272
+     "s3": 0.7312,
+     "s2": 0.7556,
+     "s1": 0.7855,
+     "p": 0.8099,
+     "r1": 0.8398,
+     "r2": 0.8642,
+     "r3": 0.8941
     },
     "fibonacci": {
-     "s3": 0.7683,
-     "s2": 0.7776,
-     "s1": 0.7833,
-     "p": 0.7925,
-     "r1": 0.8018,
-     "r2": 0.8075,
-     "r3": 0.8167
+     "s3": 0.7556,
+     "s2": 0.7764,
+     "s1": 0.7892,
+     "p": 0.8099,
+     "r1": 0.8307,
+     "r2": 0.8435,
+     "r3": 0.8642
     },
     "camarilla": {
-     "s3": 0.7825,
-     "s2": 0.7848,
-     "s1": 0.787,
-     "p": 0.7925,
-     "r1": 0.7914,
-     "r2": 0.7936,
-     "r3": 0.7959
+     "s3": 0.8004,
+     "s2": 0.8053,
+     "s1": 0.8103,
+     "p": 0.8099,
+     "r1": 0.8203,
+     "r2": 0.8253,
+     "r3": 0.8302
     },
     "woodie": {
-     "s3": 0.7529,
-     "s2": 0.7675,
-     "s1": 0.7771,
-     "p": 0.7917,
-     "r1": 0.8013,
-     "r2": 0.8159,
-     "r3": 0.8255
+     "s3": 0.7338,
+     "s2": 0.757,
+     "s1": 0.7881,
+     "p": 0.8113,
+     "r1": 0.8424,
+     "r2": 0.8656,
+     "r3": 0.8967
     },
     "demark": {
-     "s1": 0.7857,
-     "p": 0.796,
-     "r1": 0.8099
+     "s1": 0.7977,
+     "p": 0.8161,
+     "r1": 0.852
     }
    },
    "summary": {
     "oscillators": {
-     "buy": 1,
-     "sell": 9,
+     "buy": 0,
+     "sell": 10,
      "neutral": 1,
      "verdict": "strong_sell"
     },
     "moving_averages": {
-     "buy": 1,
-     "sell": 11,
+     "buy": 2,
+     "sell": 10,
      "neutral": 0,
      "verdict": "strong_sell"
     },
@@ -239,11 +239,11 @@
   },
   "weekly": {
    "bar_date": "2026-12-11",
-   "close": 0.7892,
+   "close": 0.8153,
    "oscillators": [
     {
      "name": "rsi_14",
-     "value": 32.2649,
+     "value": 33.6695,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -251,7 +251,7 @@
     },
     {
      "name": "stoch_9_6",
-     "value": 7.9243,
+     "value": 8.4793,
      "action": "oversold",
      "signal_line": null,
      "plus_di": null,
@@ -259,7 +259,7 @@
     },
     {
      "name": "stochrsi_14",
-     "value": 10.1444,
+     "value": 14.7713,
      "action": "oversold",
      "signal_line": null,
      "plus_di": null,
@@ -267,9 +267,9 @@
     },
     {
      "name": "macd_12_26",
-     "value": -0.1351,
+     "value": -0.133,
      "action": "sell",
-     "signal_line": -0.0841,
+     "signal_line": -0.0837,
      "plus_di": null,
      "minus_di": null
     },
@@ -278,12 +278,12 @@
      "value": 21.8561,
      "action": "neutral",
      "signal_line": null,
-     "plus_di": 14.66,
-     "minus_di": 32.27
+     "plus_di": 14.56,
+     "minus_di": 32.04
     },
     {
      "name": "williams_r_14",
-     "value": -85.8597,
+     "value": -83.2806,
      "action": "oversold",
      "signal_line": null,
      "plus_di": null,
@@ -291,7 +291,7 @@
     },
     {
      "name": "cci_14",
-     "value": -133.337,
+     "value": -129.9496,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -299,7 +299,7 @@
     },
     {
      "name": "atr_14",
-     "value": 0.1832,
+     "value": 0.1845,
      "action": "low_volatility",
      "signal_line": null,
      "plus_di": null,
@@ -307,7 +307,7 @@
     },
     {
      "name": "highs_lows_14",
-     "value": -0.3942,
+     "value": -0.3851,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -315,7 +315,7 @@
     },
     {
      "name": "ultimate_oscillator",
-     "value": 33.4787,
+     "value": 34.6936,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -323,7 +323,7 @@
     },
     {
      "name": "roc_12",
-     "value": -43.4792,
+     "value": -41.61,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -331,7 +331,7 @@
     },
     {
      "name": "bull_bear_power_13",
-     "value": -0.6152,
+     "value": -0.6045,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -342,66 +342,66 @@
     {
      "period": 5,
      "simple": {
-      "value": 0.8791,
+      "value": 0.8843,
       "action": "sell"
      },
      "exponential": {
-      "value": 0.8916,
+      "value": 0.9003,
       "action": "sell"
      }
     },
     {
      "period": 10,
      "simple": {
-      "value": 1.0833,
+      "value": 1.0859,
       "action": "sell"
      },
      "exponential": {
-      "value": 1.0193,
+      "value": 1.024,
       "action": "sell"
      }
     },
     {
      "period": 20,
      "simple": {
-      "value": 1.1979,
+      "value": 1.1992,
       "action": "sell"
      },
      "exponential": {
-      "value": 1.1367,
+      "value": 1.1392,
       "action": "sell"
      }
     },
     {
      "period": 50,
      "simple": {
-      "value": 1.326,
+      "value": 1.3265,
       "action": "sell"
      },
      "exponential": {
-      "value": 1.3658,
+      "value": 1.3668,
       "action": "sell"
      }
     },
     {
      "period": 100,
      "simple": {
-      "value": 1.9088,
+      "value": 1.909,
       "action": "sell"
      },
      "exponential": {
-      "value": 1.4867,
+      "value": 1.4872,
       "action": "sell"
      }
     },
     {
      "period": 200,
      "simple": {
-      "value": 1.2904,
+      "value": 1.2906,
       "action": "sell"
      },
      "exponential": {
-      "value": 1.3506,
+      "value": 1.3508,
       "action": "sell"
      }
     }
@@ -472,11 +472,11 @@
   },
   "monthly": {
    "bar_date": "2026-12-31",
-   "close": 0.7892,
+   "close": 0.8153,
    "oscillators": [
     {
      "name": "rsi_14",
-     "value": 38.5511,
+     "value": 38.8918,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -484,7 +484,7 @@
     },
     {
      "name": "stoch_9_6",
-     "value": 21.1258,
+     "value": 21.5386,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -500,9 +500,9 @@
     },
     {
      "name": "macd_12_26",
-     "value": -0.1254,
+     "value": -0.1233,
      "action": "sell",
-     "signal_line": 0.0106,
+     "signal_line": 0.011,
      "plus_di": null,
      "minus_di": null
     },
@@ -516,7 +516,7 @@
     },
     {
      "name": "williams_r_14",
-     "value": -92.6035,
+     "value": -91.2545,
      "action": "oversold",
      "signal_line": null,
      "plus_di": null,
@@ -524,7 +524,7 @@
     },
     {
      "name": "cci_14",
-     "value": -159.0648,
+     "value": -157.241,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -548,7 +548,7 @@
     },
     {
      "name": "ultimate_oscillator",
-     "value": 35.8532,
+     "value": 36.5291,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -556,7 +556,7 @@
     },
     {
      "name": "roc_12",
-     "value": -57.1622,
+     "value": -55.7455,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -564,7 +564,7 @@
     },
     {
      "name": "bull_bear_power_13",
-     "value": -1.0344,
+     "value": -1.0418,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -575,55 +575,55 @@
     {
      "period": 5,
      "simple": {
-      "value": 1.1708,
+      "value": 1.176,
       "action": "sell"
      },
      "exponential": {
-      "value": 1.0602,
+      "value": 1.0689,
       "action": "sell"
      }
     },
     {
      "period": 10,
      "simple": {
-      "value": 1.1998,
+      "value": 1.2024,
       "action": "sell"
      },
      "exponential": {
-      "value": 1.2421,
+      "value": 1.2469,
       "action": "sell"
      }
     },
     {
      "period": 20,
      "simple": {
-      "value": 1.7292,
+      "value": 1.7305,
       "action": "sell"
      },
      "exponential": {
-      "value": 1.4145,
+      "value": 1.4169,
       "action": "sell"
      }
     },
     {
      "period": 50,
      "simple": {
-      "value": 1.2135,
+      "value": 1.214,
       "action": "sell"
      },
      "exponential": {
-      "value": 1.2896,
+      "value": 1.2907,
       "action": "sell"
      }
     },
     {
      "period": 100,
      "simple": {
-      "value": 0.8503,
+      "value": 0.8506,
       "action": "sell"
      },
      "exponential": {
-      "value": 1.0426,
+      "value": 1.0431,
       "action": "sell"
      }
     },
