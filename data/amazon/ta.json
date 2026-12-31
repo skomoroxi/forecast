@@ -1,16 +1,16 @@
 {
  "asset": "amazon",
- "generated_at": "2026-12-30T07:54:31Z",
- "run_date": "2026-12-30",
+ "generated_at": "2026-12-31T07:58:06Z",
+ "run_date": "2026-12-31",
  "ohlc_basis": "actual",
  "timeframes": {
   "daily": {
-   "bar_date": "2026-12-29",
-   "close": 273.99,
+   "bar_date": "2026-12-30",
+   "close": 271.84,
    "oscillators": [
     {
      "name": "rsi_14",
-     "value": 63.4094,
+     "value": 60.4161,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -18,7 +18,7 @@
     },
     {
      "name": "stoch_9_6",
-     "value": 96.8073,
+     "value": 94.3157,
      "action": "overbought",
      "signal_line": null,
      "plus_di": null,
@@ -26,7 +26,7 @@
     },
     {
      "name": "stochrsi_14",
-     "value": 98.5201,
+     "value": 82.8837,
      "action": "overbought",
      "signal_line": null,
      "plus_di": null,
@@ -34,23 +34,23 @@
     },
     {
      "name": "macd_12_26",
-     "value": 4.5277,
+     "value": 4.5734,
      "action": "buy",
-     "signal_line": 2.4472,
+     "signal_line": 2.8724,
      "plus_di": null,
      "minus_di": null
     },
     {
      "name": "adx_14",
-     "value": 12.8874,
+     "value": 12.9933,
      "action": "neutral",
      "signal_line": null,
-     "plus_di": 32.08,
-     "minus_di": 21.17
+     "plus_di": 30.14,
+     "minus_di": 22.57
     },
     {
      "name": "williams_r_14",
-     "value": -5.3596,
+     "value": -12.5167,
      "action": "overbought",
      "signal_line": null,
      "plus_di": null,
@@ -58,7 +58,7 @@
     },
     {
      "name": "cci_14",
-     "value": 86.0912,
+     "value": 66.3405,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -66,7 +66,7 @@
     },
     {
      "name": "atr_14",
-     "value": 6.5705,
+     "value": 6.4933,
      "action": "low_volatility",
      "signal_line": null,
      "plus_di": null,
@@ -74,7 +74,7 @@
     },
     {
      "name": "highs_lows_14",
-     "value": 12.92,
+     "value": 12.105,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -82,7 +82,7 @@
     },
     {
      "name": "ultimate_oscillator",
-     "value": 67.7238,
+     "value": 63.1352,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -90,7 +90,7 @@
     },
     {
      "name": "roc_12",
-     "value": 9.6442,
+     "value": 7.7063,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -98,7 +98,7 @@
     },
     {
      "name": "bull_bear_power_13",
-     "value": 13.9303,
+     "value": 10.7845,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -109,111 +109,111 @@
     {
      "period": 5,
      "simple": {
-      "value": 273.662,
-      "action": "buy"
+      "value": 273.464,
+      "action": "sell"
      },
      "exponential": {
-      "value": 272.2683,
-      "action": "buy"
+      "value": 272.1255,
+      "action": "sell"
      }
     },
     {
      "period": 10,
      "simple": {
-      "value": 266.29,
+      "value": 268.387,
       "action": "buy"
      },
      "exponential": {
-      "value": 268.2815,
+      "value": 268.9285,
       "action": "buy"
      }
     },
     {
      "period": 20,
      "simple": {
-      "value": 261.4475,
+      "value": 261.9155,
       "action": "buy"
      },
      "exponential": {
-      "value": 263.9074,
+      "value": 264.6629,
       "action": "buy"
      }
     },
     {
      "period": 50,
      "simple": {
-      "value": 258.5636,
+      "value": 258.7514,
       "action": "buy"
      },
      "exponential": {
-      "value": 259.7611,
+      "value": 260.2348,
       "action": "buy"
      }
     },
     {
      "period": 100,
      "simple": {
-      "value": 257.8198,
+      "value": 257.7934,
       "action": "buy"
      },
      "exponential": {
-      "value": 256.701,
+      "value": 257.0007,
       "action": "buy"
      }
     },
     {
      "period": 200,
      "simple": {
-      "value": 251.5425,
+      "value": 251.843,
       "action": "buy"
      },
      "exponential": {
-      "value": 250.4886,
+      "value": 250.701,
       "action": "buy"
      }
     }
    ],
    "pivots": {
     "classic": {
-     "s3": 270.4367,
-     "s2": 271.4033,
-     "s1": 272.6967,
-     "p": 273.6633,
-     "r1": 274.9567,
-     "r2": 275.9233,
-     "r3": 277.2167
+     "s3": 263.8867,
+     "s2": 266.9133,
+     "s1": 269.3767,
+     "p": 272.4033,
+     "r1": 274.8667,
+     "r2": 277.8933,
+     "r3": 280.3566
     },
     "fibonacci": {
-     "s3": 271.4033,
-     "s2": 272.2667,
-     "s1": 272.8,
-     "p": 273.6633,
-     "r1": 274.5267,
-     "r2": 275.06,
-     "r3": 275.9233
+     "s3": 266.9133,
+     "s2": 269.0105,
+     "s1": 270.3062,
+     "p": 272.4033,
+     "r1": 274.5005,
+     "r2": 275.7961,
+     "r3": 277.8933
     },
     "camarilla": {
-     "s3": 273.3685,
-     "s2": 273.5757,
-     "s1": 273.7828,
-     "p": 273.6633,
-     "r1": 274.1972,
-     "r2": 274.4043,
-     "r3": 274.6115
+     "s3": 270.3303,
+     "s2": 270.8335,
+     "s1": 271.3368,
+     "p": 272.4033,
+     "r1": 272.3432,
+     "r2": 272.8465,
+     "r3": 273.3497
     },
     "woodie": {
-     "s3": 270.6,
-     "s2": 271.485,
-     "s1": 272.86,
-     "p": 273.745,
-     "r1": 275.12,
-     "r2": 276.005,
-     "r3": 277.38
+     "s3": 263.605,
+     "s2": 266.7725,
+     "s1": 269.095,
+     "p": 272.2625,
+     "r1": 274.585,
+     "r2": 277.7525,
+     "r3": 280.075
     },
     "demark": {
-     "s1": 273.18,
-     "p": 273.905,
-     "r1": 275.44
+     "s1": 268.145,
+     "p": 271.7875,
+     "r1": 273.635
     }
    },
    "summary": {
@@ -224,14 +224,14 @@
      "verdict": "strong_buy"
     },
     "moving_averages": {
-     "buy": 12,
-     "sell": 0,
+     "buy": 10,
+     "sell": 2,
      "neutral": 0,
      "verdict": "strong_buy"
     },
     "overall": {
-     "buy": 19,
-     "sell": 0,
+     "buy": 17,
+     "sell": 2,
      "neutral": 4,
      "verdict": "strong_buy"
     }
@@ -239,11 +239,11 @@
   },
   "weekly": {
    "bar_date": "2027-01-01",
-   "close": 273.99,
+   "close": 271.84,
    "oscillators": [
     {
      "name": "rsi_14",
-     "value": 58.9497,
+     "value": 57.8302,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -251,7 +251,7 @@
     },
     {
      "name": "stoch_9_6",
-     "value": 71.292,
+     "value": 70.388,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -259,7 +259,7 @@
     },
     {
      "name": "stochrsi_14",
-     "value": 99.1391,
+     "value": 90.902,
      "action": "overbought",
      "signal_line": null,
      "plus_di": null,
@@ -267,9 +267,9 @@
     },
     {
      "name": "macd_12_26",
-     "value": 4.8211,
+     "value": 4.6496,
      "action": "buy",
-     "signal_line": 3.3302,
+     "signal_line": 3.2959,
      "plus_di": null,
      "minus_di": null
     },
@@ -278,12 +278,12 @@
      "value": 8.899,
      "action": "neutral",
      "signal_line": null,
-     "plus_di": 20.52,
-     "minus_di": 20.62
+     "plus_di": 20.31,
+     "minus_di": 20.4
     },
     {
      "name": "williams_r_14",
-     "value": -3.4819,
+     "value": -8.1315,
      "action": "overbought",
      "signal_line": null,
      "plus_di": null,
@@ -291,7 +291,7 @@
     },
     {
      "name": "cci_14",
-     "value": 168.5117,
+     "value": 159.1317,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -299,7 +299,7 @@
     },
     {
      "name": "atr_14",
-     "value": 16.7913,
+     "value": 16.9656,
      "action": "low_volatility",
      "signal_line": null,
      "plus_di": null,
@@ -307,7 +307,7 @@
     },
     {
      "name": "highs_lows_14",
-     "value": 20.945,
+     "value": 20.205,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -315,7 +315,7 @@
     },
     {
      "name": "ultimate_oscillator",
-     "value": 47.6215,
+     "value": 46.7902,
      "action": "sell",
      "signal_line": null,
      "plus_di": null,
@@ -323,7 +323,7 @@
     },
     {
      "name": "roc_12",
-     "value": 4.405,
+     "value": 3.5857,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -331,7 +331,7 @@
     },
     {
      "name": "bull_bear_power_13",
-     "value": 26.416,
+     "value": 25.5502,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -342,66 +342,66 @@
     {
      "period": 5,
      "simple": {
-      "value": 263.898,
+      "value": 263.468,
       "action": "buy"
      },
      "exponential": {
-      "value": 266.5306,
+      "value": 265.8139,
       "action": "buy"
      }
     },
     {
      "period": 10,
      "simple": {
-      "value": 258.674,
+      "value": 258.459,
       "action": "buy"
      },
      "exponential": {
-      "value": 261.7251,
+      "value": 261.3342,
       "action": "buy"
      }
     },
     {
      "period": 20,
      "simple": {
-      "value": 257.121,
+      "value": 257.0135,
       "action": "buy"
      },
      "exponential": {
-      "value": 257.7306,
+      "value": 257.5258,
       "action": "buy"
      }
     },
     {
      "period": 50,
      "simple": {
-      "value": 246.363,
+      "value": 246.32,
       "action": "buy"
      },
      "exponential": {
-      "value": 248.3376,
+      "value": 248.2532,
       "action": "buy"
      }
     },
     {
      "period": 100,
      "simple": {
-      "value": 231.8473,
+      "value": 231.8258,
       "action": "buy"
      },
      "exponential": {
-      "value": 232.7777,
+      "value": 232.7351,
       "action": "buy"
      }
     },
     {
      "period": 200,
      "simple": {
-      "value": 197.0794,
+      "value": 197.0686,
       "action": "buy"
      },
      "exponential": {
-      "value": 206.4494,
+      "value": 206.428,
       "action": "buy"
      }
     }
@@ -472,11 +472,11 @@
   },
   "monthly": {
    "bar_date": "2026-12-31",
-   "close": 273.99,
+   "close": 271.84,
    "oscillators": [
     {
      "name": "rsi_14",
-     "value": 60.7166,
+     "value": 60.3331,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -484,7 +484,7 @@
     },
     {
      "name": "stoch_9_6",
-     "value": 70.0011,
+     "value": 69.5657,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -492,7 +492,7 @@
     },
     {
      "name": "stochrsi_14",
-     "value": 64.3289,
+     "value": 61.5394,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -500,9 +500,9 @@
     },
     {
      "name": "macd_12_26",
-     "value": 18.9031,
+     "value": 18.7316,
      "action": "buy",
-     "signal_line": 19.0058,
+     "signal_line": 18.9715,
      "plus_di": null,
      "minus_di": null
     },
@@ -516,7 +516,7 @@
     },
     {
      "name": "williams_r_14",
-     "value": -14.4847,
+     "value": -16.8421,
      "action": "overbought",
      "signal_line": null,
      "plus_di": null,
@@ -524,7 +524,7 @@
     },
     {
      "name": "cci_14",
-     "value": 95.2073,
+     "value": 92.3588,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -548,7 +548,7 @@
     },
     {
      "name": "ultimate_oscillator",
-     "value": 53.7682,
+     "value": 53.1111,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -556,7 +556,7 @@
     },
     {
      "name": "roc_12",
-     "value": 18.7029,
+     "value": 17.7714,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -564,7 +564,7 @@
     },
     {
      "name": "bull_bear_power_13",
-     "value": 23.9992,
+     "value": 24.6134,
      "action": "buy",
      "signal_line": null,
      "plus_di": null,
@@ -575,66 +575,66 @@
     {
      "period": 5,
      "simple": {
-      "value": 256.4,
+      "value": 255.97,
       "action": "buy"
      },
      "exponential": {
-      "value": 259.4859,
+      "value": 258.7692,
       "action": "buy"
      }
     },
     {
      "period": 10,
      "simple": {
-      "value": 253.589,
+      "value": 253.374,
       "action": "buy"
      },
      "exponential": {
-      "value": 252.601,
+      "value": 252.2101,
       "action": "buy"
      }
     },
     {
      "period": 20,
      "simple": {
-      "value": 240.0265,
+      "value": 239.919,
       "action": "buy"
      },
      "exponential": {
-      "value": 239.0214,
+      "value": 238.8167,
       "action": "buy"
      }
     },
     {
      "period": 50,
      "simple": {
-      "value": 190.304,
+      "value": 190.261,
       "action": "buy"
      },
      "exponential": {
-      "value": 204.1248,
+      "value": 204.0404,
       "action": "buy"
      }
     },
     {
      "period": 100,
      "simple": {
-      "value": 158.5399,
+      "value": 158.5184,
       "action": "buy"
      },
      "exponential": {
-      "value": 164.4612,
+      "value": 164.4186,
       "action": "buy"
      }
     },
     {
      "period": 200,
      "simple": {
-      "value": 92.5529,
+      "value": 92.5421,
       "action": "buy"
      },
      "exponential": {
-      "value": 116.5249,
+      "value": 116.5035,
       "action": "buy"
      }
     }
